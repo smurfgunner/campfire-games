@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campfire Games – Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0f0f0f;
+      --surface: #1a1a1a;
+      --border: #2a2a2a;
+      --text: #f0f0f0;
+      --muted: #888;
+      --accent: #ff6f3c;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      padding: 2rem 1.25rem;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    nav {
+      margin-bottom: 2.5rem;
+    }
+
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    nav a:hover { text-decoration: underline; }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.4rem;
+    }
+
+    .updated {
+      color: var(--muted);
+      font-size: 0.875rem;
+      margin-bottom: 2.5rem;
+    }
+
+    h2 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin: 2rem 0 0.6rem;
+    }
+
+    p {
+      color: #ccc;
+      margin-bottom: 0.75rem;
+    }
+
+    ul {
+      color: #ccc;
+      padding-left: 1.4rem;
+      margin-bottom: 0.75rem;
+    }
+
+    ul li { margin-bottom: 0.3rem; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.75rem 0 1rem;
+      font-size: 0.875rem;
+    }
+
+    th {
+      text-align: left;
+      color: var(--muted);
+      font-weight: 500;
+      padding: 0.5rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    td {
+      color: #ccc;
+      padding: 0.5rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+      margin-top: 3rem;
+      color: var(--muted);
+      font-size: 0.82rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <nav><a href="index.html">← Back to Support</a></nav>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: May 31, 2026</p>
+
+  <p>This Privacy Policy describes how Campfire Games handles your information. We believe privacy is a right, so this policy is intentionally simple: we do not collect, share, or sell your personal data.</p>
+
+  <h2>1. Overview</h2>
+  <p>Campfire Games is a social party game that generates AI-powered prompts across 13 game modes for groups of 2–8 players on a single shared device. All AI generation runs on your device using Apple's on-device machine learning. We do not operate any servers, create any user accounts, or store any information about you remotely.</p>
+
+  <h2>2. Information We Do Not Collect</h2>
+  <p>We do not collect:</p>
+  <ul>
+    <li>Your name, email address, or any account credentials</li>
+    <li>Location or GPS data</li>
+    <li>Device identifiers (IDFA, IDFV, device name)</li>
+    <li>Contacts, calendar, photos, or health data</li>
+    <li>Camera or microphone input</li>
+    <li>Crash reports or diagnostic data sent to us</li>
+    <li>Usage analytics or behavioral data</li>
+  </ul>
+
+  <h2>3. Information Stored on Your Device</h2>
+  <p>The following data is created when you use the app and is stored <strong>only on your device</strong>, never transmitted anywhere:</p>
+  <table>
+    <thead>
+      <tr><th>Data</th><th>What it is</th><th>Where it's stored</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Player nicknames</td>
+        <td>Randomly generated names (e.g. "Dizzy Panda") — not your real name</td>
+        <td>In memory only, discarded when the session ends</td>
+      </tr>
+      <tr>
+        <td>Prompt history</td>
+        <td>Text of up to 100 recent prompts per game mode, used to avoid repetition</td>
+        <td>On-device (UserDefaults)</td>
+      </tr>
+      <tr>
+        <td>App preferences</td>
+        <td>Sound on/off, haptics on/off, text size, language preference</td>
+        <td>On-device (UserDefaults)</td>
+      </tr>
+      <tr>
+        <td>Debug session logs</td>
+        <td>Timestamps, game modes, and prompts shown — for internal QA only</td>
+        <td>On-device (local file, never transmitted)</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>None of this data contains personal information. Uninstalling the app permanently deletes all of it.</p>
+
+  <h2>4. AI-Generated Content</h2>
+  <p>All game prompts are generated in real time using <strong>Apple's Foundation Models</strong> — on-device machine learning that runs entirely on your device's Neural Engine. No text you see or interact with is sent to any external AI service or cloud server. Prompt generation works without an internet connection.</p>
+
+  <h2>5. Device Features We Use</h2>
+  <p>The app uses the following device capabilities. No personal data is collected through any of them:</p>
+  <table>
+    <thead>
+      <tr><th>Feature</th><th>Purpose</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Accelerometer (shake detection)</td>
+        <td>Shake-to-reveal mechanic in certain game modes. A tap button is always available as an alternative.</td>
+      </tr>
+      <tr>
+        <td>Audio playback</td>
+        <td>Built-in sound effects during gameplay. Can be disabled in Settings.</td>
+      </tr>
+      <tr>
+        <td>Haptic feedback</td>
+        <td>Tactile feedback at key moments. Can be disabled in Settings.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>The app does not request access to your camera, microphone, location, contacts, calendar, photos, Bluetooth, push notifications, or any other sensitive capability.</p>
+
+  <h2>6. Network Access</h2>
+  <p>Campfire Games makes no network requests during gameplay and works entirely offline. The only network activity is Apple's App Store (StoreKit) verifying your one-time purchase — this is handled entirely by Apple and governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.</p>
+
+  <h2>7. Third-Party Services</h2>
+  <p>Campfire Games uses no third-party SDKs, analytics platforms, advertising networks, or crash-reporting services. The app is built entirely on Apple's native frameworks. No data is shared with any third party.</p>
+
+  <h2>8. Purchases</h2>
+  <p>Campfire Games is a one-time paid app with no subscriptions and no in-app purchases. All payment processing is handled by Apple through the App Store. We do not receive or store your payment information.</p>
+
+  <h2>9. Children's Privacy</h2>
+  <p>Campfire Games is rated 17+ on the App Store due to mature and suggestive content. It is not directed at children. We do not knowingly collect any information from anyone — making the app technically safe regardless of age — but parents should ensure the content is appropriate for their household before allowing access.</p>
+
+  <h2>10. Data Security</h2>
+  <p>Because all data is stored locally on your device, its security is governed by your device's built-in protections — screen lock, Face ID / Touch ID, and iOS data encryption. We have no servers to secure or breach.</p>
+
+  <h2>11. Your Rights</h2>
+  <p>Since we store no data about you on any server, there is nothing for us to access, export, or delete on your behalf. To remove all data associated with the app, simply uninstall Campfire Games from your device.</p>
+
+  <h2>12. Changes to This Policy</h2>
+  <p>If this policy changes materially, we will update the "Last updated" date at the top of this document. We encourage you to review this policy periodically. Continued use of the app after any change constitutes acceptance of the updated policy.</p>
+
+  <h2>13. Contact</h2>
+  <p>If you have questions about this Privacy Policy, please contact:<br/>
+  <a href="mailto:vahidgr@yahoo.com">vahidgr@yahoo.com</a></p>
+
+  <footer>
+    <p>© 2026 Vahid Ghanbarpour. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
